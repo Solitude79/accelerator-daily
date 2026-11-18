@@ -1,0 +1,5 @@
+export { contacts } from './model/contacts'
+export { socials } from './model/socials'
+export type { ContactChannel, SocialLink } from './model/types'
+export { default as ContactLink } from './ui/ContactLink.vue'
+export { default as SocialButton } from './ui/SocialButton.vue'
