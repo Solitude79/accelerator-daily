@@ -20,6 +20,15 @@ npm run build       # проверка типов + production-сборка в d
 npm run preview     # локальный предпросмотр сборки
 ```
 
+## Деплой
+
+Сайт автоматически собирается и публикуется на GitHub Pages при пуше в `main`
+(workflow `.github/workflows/deploy.yml`).
+
+- Публичный адрес: <https://solitude79.github.io/accelerator-daily/>
+- Первый запуск: **Settings → Pages → Source → GitHub Actions**.
+- Ручной запуск: **Actions → Deploy to GitHub Pages → Run workflow**.
+
 ## Структура (FSD)
 
 ```
