@@ -6,6 +6,8 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  // GitHub Pages: сайт живёт в подпапке репозитория, поэтому пути относительные
+  base: './',
   plugins: [vue(), tailwindcss()],
   server: {
     open: true // Автоматически откроет проект в браузере по умолчанию
